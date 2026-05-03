@@ -1,0 +1,32 @@
+# User Profile
+# Fill in your personal details. Claude uses this to personalise responses,
+# suggest focus areas, and align work to your context.
+
+name: "{{YOUR_NAME}}"                    # e.g. Jane Smith
+role: "{{YOUR_ROLE}}"                    # e.g. Senior Product Manager
+company: "Mews"
+team: "{{YOUR_TEAM}}"                   # e.g. Product, Engineering, Revenue, Customer Success
+career_level: "{{senior|mid|junior}}"   # junior / mid / senior / staff / principal
+email_domain: "mews.com"
+
+communication:
+  directness: "{{very_direct}}"         # very_direct / direct / balanced / diplomatic
+  detail_level: "{{balanced}}"          # high / balanced / concise
+  tone: "{{strategic}}"                 # strategic / tactical / collaborative
+
+demo_mode: false                        # set true to redact sensitive output in demos
+
+journaling:
+  morning: false                        # enable morning journal prompts
+  evening: false                        # enable evening journal prompts
+
+calendar:
+  work_calendar: "{{Calendar}}"         # name of your primary calendar in macOS Calendar app
+
+integrations:
+  todoist: false       # set true if Todoist MCP is configured
+  calendar: false      # set true if calendar_server.py is running
+  atlassian: false     # set true if Atlassian MCP is configured
+  glean: false         # set true if Glean MCP is configured
+  github: false        # set true if GitHub MCP is configured
+  slack: false         # set true if Slack MCP is configured

@@ -1,0 +1,11 @@
+{
+  "name": "github",
+  "description": "GitHub Copilot MCP for repository and code context",
+  "server": {
+    "url": "https://api.githubcopilot.com/mcp/",
+    "headers": {
+      "Authorization": "Bearer ${GITHUB_PAT}"
+    }
+  },
+  "notes": "Requires a GitHub PAT. Update the Authorization header with your current token. Do not hardcode tokens - replace ${GITHUB_PAT} with actual token value."
+}

@@ -1,0 +1,26 @@
+# Strategic Pillars
+# Define 3–5 themes that all your work maps to.
+# Claude uses these to align daily plans, project health checks,
+# and weekly reviews to your top priorities.
+#
+# Replace the examples below with your own pillars.
+
+pillars:
+  - id: ship_product
+    name: "Ship the Product"
+    description: "Get v1 to market — close the gap between where we are and launch"
+
+  - id: customer_trust
+    name: "Customer Trust"
+    description: "Build quality, reliability, and a support experience customers love"
+
+  - id: team_capability
+    name: "Team Capability"
+    description: "Hire, onboard, and enable the team to execute independently"
+
+  - id: strategic_clarity
+    name: "Strategic Clarity"
+    description: "Own the product direction and communicate it clearly to stakeholders"
+
+# Quarter Goals are tracked in 01-Quarter_Goals/Quarter_Goals.md
+# Week priorities are tracked in 02-Week_Priorities/Week_Priorities.md

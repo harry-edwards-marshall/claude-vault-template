@@ -1,0 +1,88 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Obsidian workspace state (personal)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Cursor editor config
+.cursor/
+
+# ── Personal content (not part of the shareable template) ────────────────────
+# These files live on the main branch but are excluded from the shareable OS.
+
+# Company-specific MCP context
+.claude/Mews_Context/
+
+# RMS-specific skills (replaced by generic equivalents)
+.claude/skills/rms-legal-review/
+.claude/skills/rms-support-analysis/
+.claude/skills/export-rms-context/
+
+# Personal daily plans
+04-Daily_Priorities/
+
+# Personal monthly reviews (dated)
+02-Monthly_Priorities/[0-9][0-9][0-9][0-9]_*
+
+# Personal inbox items (dated)
+00-Inbox/[0-9][0-9][0-9][0-9]_*
+
+# Personal week priorities (dated)
+03-Week_Priorities/[0-9][0-9][0-9][0-9]_W*
+
+# Personal task files
+05-Tasks/2026_*
+
+# Personal project content
+06-Projects/00_Strategic_Overview/20260213_Dictated.md
+06-Projects/00_Strategic_Overview/Mews_Master.md
+06-Projects/00_Strategic_Overview/Mews_RMS_Vision_2026.md
+06-Projects/00_Strategic_Overview/Pricing_Controls.md
+06-Projects/00_Strategic_Overview/Quarterly_Strategic_Themes.md
+06-Projects/00_Strategic_Overview/RMS_Master.md
+06-Projects/01_Launch_New_RMS/
+06-Projects/02_Cross_Product_Innovations/
+06-Projects/03_RMS_Ecosystem_Integration/
+06-Projects/04_Data_Model_Optimization/
+06-Projects/05_RMS_GTM_Sales_Enablement/
+06-Projects/06_Product_Intuitiveness_and_Self_Serve/
+06-Projects/07_Feedback_and_Assessment_Loop/
+
+# Personal areas
+07-Areas/Career/
+07-Areas/*_Style_Guide.md
+07-Areas/Meetings/
+07-Areas/People/External/
+07-Areas/People/Internal/
+07-Areas/RMS/
+07-Areas/Revenue_Services/
+
+# Personal resources
+08-Resources/Calendar_MCP_Troubleshooting.md
+08-Resources/Claude_Project_Export/
+08-Resources/Colleague_Laundry_Advice_Reference.md
+08-Resources/RMS_Research/
+08-Resources/Writing_Topics.md
+08-Resources/_Notion_Export_Harry_Context/
+
+# Personal archives
+09-Archives/
+
+# Personal system files
+System/.onboarding-complete
+System/identity-model.md
+System/Improvement_Backlog.md
+System/Session_Learnings/
+System/Token_Optimisation_Log.md
+System/integrations/
+System/metrics/
+System/usage_log.md

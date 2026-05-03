@@ -1,0 +1,10 @@
+{
+  "name": "glean",
+  "description": "Search company knowledge base for internal context, documentation, and information",
+  "server": {
+    "type": "http",
+    "url": "https://mews-be.glean.com/mcp/default",
+    "headers": {}
+  },
+  "notes": "Provides access to Mews internal knowledge base. Use when asked to check company context."
+}

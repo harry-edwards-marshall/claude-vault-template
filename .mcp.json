@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "work-mcp": {
+      "command": "python3",
+      "args": ["core/mcp/work_server.py"],
+      "env": {
+        "VAULT_PATH": "."
+      }
+    },
+    "loom-transcript": {
+      "command": "npx",
+      "args": ["-y", "@daanvanhulsen/loom-transcript-mcp"]
+    },
+    "loom-library": {
+      "command": "python3",
+      "args": ["core/mcp/loom_library_server.py"],
+      "env": {
+        "VAULT_PATH": "."
+      }
+    },
+    "todoist": {
+      "type": "http",
+      "url": "https://ai.todoist.net/mcp"
+    },
+    "atlassian": {
+      "command": "npx",
+      "args": ["-y", "@anthropic-ai/mcp-atlassian"],
+      "env": {
+        "ATLASSIAN_URL": "https://{{YOUR_DOMAIN}}.atlassian.net",
+        "ATLASSIAN_EMAIL": "REPLACE_WITH_YOUR_EMAIL",
+        "ATLASSIAN_API_TOKEN": "REPLACE_WITH_YOUR_TOKEN"
+      }
+    },
+    "glean": {
+      "command": "npx",
+      "args": ["-y", "@anthropic-ai/mcp-glean"],
+      "env": {
+        "GLEAN_API_TOKEN": "REPLACE_WITH_YOUR_TOKEN",
+        "GLEAN_SUBDOMAIN": "{{YOUR_SUBDOMAIN}}"
+      }
+    }
+  }
+}

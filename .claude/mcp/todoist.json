@@ -1,0 +1,12 @@
+{
+  "name": "todoist",
+  "description": "Todoist task management integration via personal API token",
+  "server": {
+    "command": "npx",
+    "args": ["-y", "todoist-mcp"],
+    "env": {
+      "API_KEY": "5bf3820a097576f504a19af0543bffe320bd5a14"
+    }
+  },
+  "notes": "Uses personal API token (never expires). Package expects API_KEY env var. Token also stored in ~/.zshrc as TODOIST_API_TOKEN for reference."
+}
